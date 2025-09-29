@@ -1,6 +1,6 @@
+import 'package:assignment_4_screen/app/config/strings/strings_exports.dart';
 import 'package:assignment_4_screen/app/config/theme/app_colors.dart';
 import 'package:assignment_4_screen/app/config/theme/app_dimensions.dart';
-import 'package:assignment_4_screen/app/config/strings/strings_exports.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:google_fonts/google_fonts.dart';

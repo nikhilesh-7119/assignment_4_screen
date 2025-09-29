@@ -1,8 +1,8 @@
 import 'package:assignment_4_screen/app/config/theme/app_colors.dart';
 import 'package:assignment_4_screen/app/config/theme/app_theme.dart';
-import 'package:assignment_4_screen/features/home/presentation/widgets/home_app_bar.dart';
-import 'package:assignment_4_screen/features/home/presentation/widgets/filter_chips_row.dart';
 import 'package:assignment_4_screen/features/home/presentation/widgets/avatar_stack.dart';
+import 'package:assignment_4_screen/features/home/presentation/widgets/filter_chips_row.dart';
+import 'package:assignment_4_screen/features/home/presentation/widgets/home_app_bar.dart';
 import 'package:assignment_4_screen/features/home/presentation/widgets/main_content_section.dart';
 import 'package:assignment_4_screen/features/home/presentation/widgets/bottom_navigation_row.dart';
 import 'package:flutter/material.dart';
