@@ -1,6 +1,6 @@
-import 'package:assignment_4_screen/screens/home_screen.dart';
-import 'package:assignment_4_screen/screens/mixer_plan_screen.dart';
-import 'package:assignment_4_screen/screens/mixer_screen.dart';
+import 'package:assignment_4_screen/features/home/presentation/pages/home_page.dart';
+import 'package:assignment_4_screen/features/mixer/presentation/pages/mixer_page.dart';
+import 'package:assignment_4_screen/features/mixer_plan/presentation/pages/mixer_plan_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -19,7 +19,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: HomeScreen(),
+      home: const HomePage(),
     );
   }
 }
